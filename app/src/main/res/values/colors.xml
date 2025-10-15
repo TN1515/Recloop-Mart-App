@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_primary">#34C759</color>
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="background">#F2F2F7</color>
+    <color name="gray_light">#E5E5EA</color>
+    <color name="vip_card_bg">#FFF8E1</color>
+    <color name="vip_gold">#D8C27A</color>
+</resources>

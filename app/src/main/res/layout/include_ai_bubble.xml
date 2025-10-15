@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aiBubbleContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom|start"
+    android:layout_marginStart="16dp"
+    android:layout_marginBottom="64dp">
+
+    <ImageView
+        android:id="@+id/ivAiBubble"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_ai_bubble"
+        android:src="@drawable/ic_robot"
+        android:padding="12dp"
+        android:contentDescription="ai" />
+
+    <!-- Popup menu container hidden by default -->
+    <LinearLayout
+        android:id="@+id/aiMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="top|start"
+        android:layout_marginTop="-8dp"
+        android:visibility="gone"
+        android:background="@drawable/bg_icon_button"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/btnCompare"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="So sánh sản phẩm"
+            android:textColor="@color/text_primary" />
+        <TextView
+            android:id="@+id/btnAnalyze"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Phân tích sản phẩm bằng AI"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="8dp" />
+        <TextView
+            android:id="@+id/btnChat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chat với AI"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+</FrameLayout>
+
+
